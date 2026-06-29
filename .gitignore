@@ -1,0 +1,14 @@
+# MATLAB generated files
+*.asv
+*.m~
+*.mex*
+slprj/
+sccprj/
+
+# Large simulation data (too big for GitHub)
+*.mat
+*.fig
+
+# OS
+.DS_Store
+Thumbs.db
